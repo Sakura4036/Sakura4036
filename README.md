@@ -24,7 +24,7 @@
 <tr><td>
   
 ### About Me
-  <p>&emsp;&emsp;大家好，我叫黄同学。</p>
+  <p>&emsp;&emsp;大家好，我是Javen。</p>
   <p>&emsp;&emsp;喜欢电子游戏、电影、动漫、小说。</p>
   <p>&emsp;&emsp;热爱计算机科学，励志成为一名优秀的(AI)程序员。</p>
     

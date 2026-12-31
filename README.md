@@ -1,66 +1,25 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 760px)" srcset="assets/still-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.webp">
+  <source media="(max-width: 760px)" srcset="assets/shanghai-mobile.svg">
+  <img src="assets/shanghai.svg" width="100%" alt="Javen · AI native 开发者。我做 AI 编程工具，也做像素风代码年报。平时喜欢游戏、电影、动漫和小说。">
+</picture>
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/stats-mobile.svg">
+  <img src="assets/stats.svg" width="100%" alt="个人经历、近 12 个月 GitHub 贡献与活跃天数、公开仓库和非 fork 仓库主语言分布">
+</picture>
 
-<div align="center">
-  <div>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0E90F7&random=false&width=435&lines=Have+a+nice+day" alt="Typing SVG" />
-    </a>
-  </div>
-  
-  <!-- for beauty 留个空行好看点 -->
-  <div>
-    &nbsp; 
-  </div>
-  
-  <div>
-    <a href="https://blog.csdn.net/qq_42079944"><img src="https://img.shields.io/badge/CSDN-论坛-blue" /></a>&emsp;
-<!--     <a href="https://space.bilibili.com/40426788/"><img src="https://img.shields.io/badge/Bilibili-B站-ff69b4" /></a>&emsp; -->
-    <!-- visitor statistics logo 访问量统计徽标 -->
-    <img src="https://komarev.com/ghpvc/?username=Sakura4036&label=Views&color=0e75b6&style=flat" alt="访问量统计" />
-  </div>
-</div>
+### 代表作品
 
-<table>
-  
-<tr><td>
-  
-### About Me
-  <p>&emsp;&emsp;大家好，我是Javen。</p>
-  <p>&emsp;&emsp;喜欢电子游戏、电影、动漫、小说。</p>
-  <p>&emsp;&emsp;热爱计算机科学，励志成为一名优秀的(AI)程序员。</p>
-    
-</td></tr>
+<a href="https://sakura4036.github.io/code-odyssey/night.html"><img align="left" width="17%" src="assets/night.webp" alt="凌晨扛把子示例"></a> <a href="https://sakura4036.github.io/code-odyssey/ranger.html"><img align="left" width="17%" src="assets/ranger.webp" alt="仓库分享王示例"></a> <a href="https://sakura4036.github.io/code-odyssey/guard.html"><img align="left" width="17%" src="assets/guard.webp" alt="审码神探示例"></a>
 
-<tr><td>
+### 代码奇旅
 
-  ### Work Experience
-    - As a AI algorithm engineer.   📌 2021-10-8 —— Now
-  
-</td></tr>
+把 GitHub 和 Gitee 的提交记录做成一份像素年报。打开一个 HTML 文件，就能离线重看这一年。
 
-<tr><td>
-  
-  ### 📊 WakaTime
-  <picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=Sakura4036&show_icons=true&theme=synthwave&show_icons=true"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakura4036&layout=compact"
-    media="(prefers-color-scheme: light)"
-  />
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Sakura4036&layout=compact&text_color=f0f6fc&bg_color=00000000&hide_border=true&hide_title=true" />
-  </picture>
+[体验示例 ↗](https://sakura4036.github.io/code-odyssey/night.html)　 [查看源码 ↗](https://github.com/Sakura4036/code-odyssey)
 
-</td></tr>
+<br clear="all">
+<br>
 
-<tr><td>
-    <!-- GitHub 数据统计 -->
-<img height="137px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Sakura4036&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" />
-<!--
-  <img height="137px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Sakura4036&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /><br>
-  -->
-    
-</td></tr>
-
-</table>
+<a href="https://github.com/Sakura4036/vibe-skills"><img src="assets/vibe.svg" alt="Vibe Skills · 从需求讨论到代码审查，和 AI 一起完成开发。"></a> <a href="https://github.com/Sakura4036/openapi2cli"><img src="assets/cli.svg" alt="OpenAPI2CLI · 从 OpenAPI 文档生成命令行工具。"></a>

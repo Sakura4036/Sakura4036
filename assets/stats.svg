@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="415" viewBox="0 0 860 415">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#172337}
+.sub{fill:#536175}.bar{fill:#4581be}path{stroke:#dce1e9}
+@media(prefers-color-scheme:dark){text{fill:#edf2fb}.sub{fill:#aab5c6}.bar{fill:#83b5ed}path{stroke:#2c3340}}
+</style>
+<text x="95" y="46" font-size="26" font-weight="650" class="" text-anchor="end">199</text>
+<text x="104" y="44" font-size="13" font-weight="400" class="sub" text-anchor="start">近 12 个月贡献</text>
+<path d="M215 20v34"/>
+<text x="310" y="46" font-size="26" font-weight="650" class="" text-anchor="end">43</text>
+<text x="319" y="44" font-size="13" font-weight="400" class="sub" text-anchor="start">活跃天数</text>
+<path d="M430 20v34"/>
+<text x="525" y="46" font-size="26" font-weight="650" class="" text-anchor="end">35</text>
+<text x="534" y="44" font-size="13" font-weight="400" class="sub" text-anchor="start">公开仓库</text>
+<path d="M645 20v34"/>
+<text x="740" y="46" font-size="26" font-weight="650" class="" text-anchor="end">15</text>
+<text x="749" y="44" font-size="13" font-weight="400" class="sub" text-anchor="start">非 fork 仓库</text>
+<path d="M0 74H860"/>
+<text x="0" y="118" font-size="19" font-weight="650" class="" text-anchor="start">个人经历</text>
+<path d="M73 153v200"/>
+<text x="0" y="158" font-size="13" font-weight="400" class="sub" text-anchor="start">2018.08</text>
+<circle cx="73" cy="153" r="3.1" class="bar"/>
+<text x="92" y="158" font-size="14" font-weight="400" class="" text-anchor="start">加入 GitHub。</text>
+<text x="0" y="198" font-size="13" font-weight="400" class="sub" text-anchor="start">2022.10</text>
+<circle cx="73" cy="193" r="3.1" class="bar"/>
+<text x="92" y="198" font-size="14" font-weight="400" class="" text-anchor="start">编写《Python 项目开发指南》。</text>
+<text x="0" y="238" font-size="13" font-weight="400" class="sub" text-anchor="start">2025.04</text>
+<circle cx="73" cy="233" r="3.1" class="bar"/>
+<text x="92" y="238" font-size="14" font-weight="400" class="" text-anchor="start">开发 Dify 插件。</text>
+<text x="0" y="278" font-size="13" font-weight="400" class="sub" text-anchor="start">2026.03</text>
+<circle cx="73" cy="273" r="3.1" class="bar"/>
+<text x="92" y="278" font-size="14" font-weight="400" class="" text-anchor="start">开发 OpenAPI2CLI。</text>
+<text x="0" y="318" font-size="13" font-weight="400" class="sub" text-anchor="start">2026.11</text>
+<circle cx="73" cy="313" r="3.1" class="bar"/>
+<text x="92" y="318" font-size="14" font-weight="400" class="" text-anchor="start">发布 Vibe Skills。</text>
+<text x="0" y="358" font-size="13" font-weight="400" class="sub" text-anchor="start">2026.12</text>
+<circle cx="73" cy="353" r="3.1" class="bar"/>
+<text x="92" y="358" font-size="14" font-weight="400" class="" text-anchor="start">发布代码奇旅。</text>
+<text x="453" y="118" font-size="19" font-weight="650" class="" text-anchor="start">每月贡献</text>
+<rect x="459.96" y="240" width="20" height="3" rx="2" class="bar"><title>2026-01 · 3</title></rect>
+<text x="469.958" y="234" font-size="11" font-weight="400" class="sub" text-anchor="middle">3</text>
+<text x="469.958" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">1月</text>
+<rect x="493.88" y="242" width="20" height="1" rx="2" class="bar"><title>2026-02 · 1</title></rect>
+<text x="503.875" y="236" font-size="11" font-weight="400" class="sub" text-anchor="middle">1</text>
+<text x="503.875" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">2月</text>
+<rect x="527.79" y="181" width="20" height="62" rx="2" class="bar"><title>2026-03 · 61</title></rect>
+<text x="537.792" y="175" font-size="11" font-weight="400" class="sub" text-anchor="middle">61</text>
+<text x="537.792" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">3月</text>
+<rect x="561.71" y="231" width="20" height="12" rx="2" class="bar"><title>2026-04 · 12</title></rect>
+<text x="571.708" y="225" font-size="11" font-weight="400" class="sub" text-anchor="middle">12</text>
+<text x="571.708" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">4月</text>
+<rect x="595.62" y="243" width="20" height="0" rx="2" class="bar"><title>2026-05 · 0</title></rect>
+<text x="605.625" y="237" font-size="11" font-weight="400" class="sub" text-anchor="middle">0</text>
+<text x="605.625" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">5月</text>
+<rect x="629.54" y="232" width="20" height="11" rx="2" class="bar"><title>2026-06 · 11</title></rect>
+<text x="639.542" y="226" font-size="11" font-weight="400" class="sub" text-anchor="middle">11</text>
+<text x="639.542" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">6月</text>
+<rect x="663.46" y="243" width="20" height="0" rx="2" class="bar"><title>2026-07 · 0</title></rect>
+<text x="673.458" y="237" font-size="11" font-weight="400" class="sub" text-anchor="middle">0</text>
+<text x="673.458" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">7月</text>
+<rect x="697.38" y="242" width="20" height="1" rx="2" class="bar"><title>2026-08 · 1</title></rect>
+<text x="707.375" y="236" font-size="11" font-weight="400" class="sub" text-anchor="middle">1</text>
+<text x="707.375" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">8月</text>
+<rect x="731.29" y="243" width="20" height="0" rx="2" class="bar"><title>2026-09 · 0</title></rect>
+<text x="741.292" y="237" font-size="11" font-weight="400" class="sub" text-anchor="middle">0</text>
+<text x="741.292" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">9月</text>
+<rect x="765.21" y="240" width="20" height="3" rx="2" class="bar"><title>2026-10 · 3</title></rect>
+<text x="775.208" y="234" font-size="11" font-weight="400" class="sub" text-anchor="middle">3</text>
+<text x="775.208" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">10月</text>
+<rect x="799.12" y="218" width="20" height="25" rx="2" class="bar"><title>2026-11 · 24</title></rect>
+<text x="809.125" y="212" font-size="11" font-weight="400" class="sub" text-anchor="middle">24</text>
+<text x="809.125" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">11月</text>
+<rect x="833.04" y="158" width="20" height="85" rx="2" fill="#ea997c"><title>2026-12 · 83</title></rect>
+<text x="843.042" y="152" font-size="11" font-weight="400" class="sub" text-anchor="middle">83</text>
+<text x="843.042" y="260" font-size="11" font-weight="400" class="sub" text-anchor="middle">12月</text>
+<text x="453" y="300" font-size="19" font-weight="650" class="" text-anchor="start">仓库主语言</text>
+<rect x="453.00" y="314" width="185.08" height="9" rx="2" fill="#538fcc"/>
+<circle cx="457" cy="345" r="4" fill="#538fcc"/>
+<text x="465" y="349" font-size="12" font-weight="400" class="sub" text-anchor="start">Python 6</text>
+<rect x="640.08" y="314" width="92.54" height="9" rx="2" fill="#46b0a4"/>
+<circle cx="558.75" cy="345" r="4" fill="#46b0a4"/>
+<text x="566.75" y="349" font-size="12" font-weight="400" class="sub" text-anchor="start">TypeScript 3</text>
+<rect x="734.62" y="314" width="92.54" height="9" rx="2" fill="#e0b449"/>
+<circle cx="660.5" cy="345" r="4" fill="#e0b449"/>
+<text x="668.5" y="349" font-size="12" font-weight="400" class="sub" text-anchor="start">JavaScript 3</text>
+<rect x="829.15" y="314" width="30.85" height="9" rx="2" fill="#db7356"/>
+<circle cx="762.25" cy="345" r="4" fill="#db7356"/>
+<text x="770.25" y="349" font-size="12" font-weight="400" class="sub" text-anchor="start">HTML 1</text>
+<path d="M0 381H860"/>
+<text x="859" y="404" font-size="11" font-weight="400" class="sub" text-anchor="end">GitHub · 2026.12.31</text>
+</svg>

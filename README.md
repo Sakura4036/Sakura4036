@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 760px)" srcset="assets/still-mobile.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.webp">
   <source media="(max-width: 760px)" srcset="assets/shanghai-mobile.svg">
-  <img src="assets/shanghai.svg" width="100%" alt="Javen · AI native 开发者。我做 AI 编程工具，也做像素风代码年报。平时喜欢游戏、电影、动漫和小说。">
+  <img src="assets/shanghai.svg" width="100%" alt="Javen · AI native 开发者 · 相信 AI 成为 AI · 大睡理论">
 </picture>
 <picture>
   <source media="(max-width: 760px)" srcset="assets/stats-mobile.svg">
@@ -15,7 +15,7 @@
 
 ### 代码奇旅
 
-把 GitHub 和 Gitee 的提交记录做成一份像素年报。打开一个 HTML 文件，就能离线重看这一年。
+把 GitHub 和 Gitee 的提交记录做成一份像素年报。
 
 [体验示例 ↗](https://sakura4036.github.io/code-odyssey/night.html)　 [查看源码 ↗](https://github.com/Sakura4036/code-odyssey)
 
